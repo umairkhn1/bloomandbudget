@@ -39,7 +39,7 @@ DOMAIN = SITE["domain"].rstrip("/")
 EMAIL = SITE["contactEmail"]
 BRAND = SITE["name"]
 TODAY = datetime.date.today().isoformat()
-CSS_VERSION = "11"
+CSS_VERSION = "12"
 
 WRITTEN = []
 

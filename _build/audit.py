@@ -36,7 +36,7 @@ def route_to_file(path):
 
 
 STATIC_EXT = (".css", ".js", ".png", ".jpg", ".jpeg", ".webp", ".svg",
-              ".ico", ".xml", ".txt", ".pdf", ".json", ".woff2")
+              ".ico", ".xml", ".txt", ".pdf", ".json", ".woff2", ".zip")
 
 
 def ids_in(doc):

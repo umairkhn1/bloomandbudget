@@ -90,7 +90,7 @@ def main():
     print(f"new tree {new_tree['sha'][:10]}  ({len(tree)} entries)")
 
     commit = call("POST", f"{API}/git/commits", {
-        "message": "Publish the three missing queue posts (habits, CV, remote skills)",
+        "message": "Add four planner sheets plus bundle, wire the picker into the planner page",
         "tree": new_tree["sha"],
         "parents": [head_sha],
     })

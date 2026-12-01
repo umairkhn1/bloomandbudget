@@ -511,6 +511,40 @@ h3 { font-size: 1.3rem; line-height: 1.3; }
 .callout h3 { margin: 0 0 0.5rem; color: #47624f; }
 .callout p { margin: 0; font-size: 0.97rem; }
 
+.sheet-list {
+  display: grid;
+  gap: 1.1rem;
+  margin: 1.8rem 0 1.4rem;
+}
+.sheet {
+  border: 1px solid #e3dbcd;
+  border-radius: 10px;
+  padding: 1.1rem 1.3rem;
+  background: #fffdfa;
+}
+.sheet h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.02rem;
+  letter-spacing: 0.01em;
+}
+.sheet p {
+  margin: 0 0 0.55rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.sheet .sheet-dl { margin: 0; }
+.sheet .sheet-dl a {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (min-width: 780px) {
+  .sheet-list { grid-template-columns: 1fr 1fr; }
+}
+
 .product-box {
   background: var(--card);
   border: 1.5px solid var(--rose);
