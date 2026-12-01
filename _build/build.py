@@ -36,7 +36,7 @@ CATS = json.loads((BUILD / "categories.json").read_text())
 SITE = CFG["site"]
 AUTHOR = CFG["author"]
 DOMAIN = SITE["domain"].rstrip("/")
-EMAIL = SITE["contactEmail"]
+EMAIL = SITE.get("contactEmail") or ""
 BRAND = SITE["name"]
 TODAY = datetime.date.today().isoformat()
 CSS_VERSION = "12"
@@ -117,7 +117,7 @@ def footer():
         '            <li><a href="/blog">All posts</a></li>',
         '            <li><a href="/free-budget-template">Free budget template</a></li>',
         '            <li><a href="/about">About</a></li>',
-        f'            <li><a href="mailto:{EMAIL}">Contact</a></li>',
+        f'            <li><a href="{"/about#contact" if not EMAIL else "mailto:" + EMAIL}">Contact</a></li>',
     ])
     return fill(FOOTER_TMPL, {
         "LATEST_POSTS": latest,
@@ -127,6 +127,7 @@ def footer():
                             "paychecks, and the money decisions that come "
                             "with them."),
         "EMAIL": EMAIL,
+        "EMAIL_BLOCK": f' <a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else "",
         "YEAR": str(datetime.date.today().year),
     })
 
@@ -151,6 +152,7 @@ def newsletter(variant="section", subject="Money Bloom"):
         "MAILCHIMP_LIST": esc(n.get("mailchimpListId") or ""),
         "BUTTONDOWN_USER": esc(n.get("buttondownUser") or ""),
         "EMAIL": EMAIL,
+        "EMAIL_BLOCK": f' <a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else "",
     })
 
 
@@ -294,7 +296,7 @@ ORG_NODE = {
     },
     "description": SITE["description"],
     "sameAs": ["https://www.pinterest.com/bloomandbudget1/"],
-    "email": SITE["contactEmail"],
+    **({"email": EMAIL} if EMAIL else {}),
 }
 
 
@@ -411,6 +413,7 @@ def page_tokens():
         "POST_COUNT": len(POSTS),
         "AVG_READ": int(round(sum(p["_read"] for p in POSTS) / len(POSTS))),
         "EMAIL": EMAIL,
+        "EMAIL_BLOCK": f' <a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else "",
         "DOMAIN": DOMAIN,
         "DOMAIN_HOST": SITE["domainHost"],
         "AUTHOR_NAME": AUTHOR["name"],
@@ -995,7 +998,7 @@ def build_llms():
         f"priced in {SITE['currency']}, and aimed at one narrow niche: budgeting a first salary, "
         "building savings, avoiding expensive mistakes, and the career moves that pay for all of it.",
         "",
-        f"Author: {AUTHOR['name']}. Contact: {SITE['contactEmail']}. "
+        f"Author: {AUTHOR['name']}. "
         "Educational content only, not financial advice.",
         "",
         "## Posts",
