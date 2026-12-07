@@ -90,7 +90,7 @@ def main():
     print(f"new tree {new_tree['sha'][:10]}  ({len(tree)} entries)")
 
     commit = call("POST", f"{API}/git/commits", {
-        "message": "Remove the personal Gmail from every page",
+        "message": "Add bloomandbudgett@gmail.com as the site contact address",
         "tree": new_tree["sha"],
         "parents": [head_sha],
     })

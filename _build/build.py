@@ -998,8 +998,8 @@ def build_llms():
         f"priced in {SITE['currency']}, and aimed at one narrow niche: budgeting a first salary, "
         "building savings, avoiding expensive mistakes, and the career moves that pay for all of it.",
         "",
-        f"Author: {AUTHOR['name']}. "
-        "Educational content only, not financial advice.",
+        f"Author: {AUTHOR['name']}. " + (f"Contact: {EMAIL}. " if EMAIL else "")
+        + "Educational content only, not financial advice.",
         "",
         "## Posts",
         "",
