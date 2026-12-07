@@ -1168,3 +1168,59 @@ input:focus-visible,
   .share-bar { flex-direction: column; align-items: flex-start; }
   .breadcrumbs li[aria-current] { max-width: 70vw; }
 }
+
+/* rent calculator */
+.calc {
+  border: 1px solid #e3dbcd;
+  border-radius: 12px;
+  background: #fffdfa;
+  padding: 1.4rem 1.4rem 1.1rem;
+  margin: 2rem 0 2.4rem;
+}
+.calc-fields {
+  display: grid;
+  gap: 0.9rem;
+}
+.calc-fields label {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  display: grid;
+  gap: 0.35rem;
+}
+.calc-fields input {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #d6cdbe;
+  border-radius: 8px;
+  background: #fff;
+  max-width: 16rem;
+}
+.calc-fields input:focus {
+  outline: 2px solid #a85a3c;
+  outline-offset: 1px;
+}
+.calc-hint {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 0;
+}
+.calc-out {
+  margin-top: 1.2rem;
+  border-top: 1px solid #e3dbcd;
+  padding-top: 0.9rem;
+  display: grid;
+  gap: 0.55rem;
+}
+.calc-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+.calc-line span { color: var(--ink-soft); }
+.calc-line strong { color: #22392b; font-variant-numeric: tabular-nums; }

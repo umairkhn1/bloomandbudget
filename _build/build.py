@@ -115,6 +115,7 @@ def footer():
     )
     site_links = "\n".join([
         '            <li><a href="/blog">All posts</a></li>',
+        '            <li><a href="/rent-calculator">Rent calculator</a></li>',
         '            <li><a href="/free-budget-template">Free budget template</a></li>',
         '            <li><a href="/about">About</a></li>',
         f'            <li><a href="{"/about#contact" if not EMAIL else "mailto:" + EMAIL}">Contact</a></li>',
@@ -898,6 +899,12 @@ LEGAL_PAGES = {
         "desc": "The simple terms for using Bloom & Budget: what you may share, what you may not copy, and the limits of what this site promises.",
         "h1": "Terms of Use",
         "og": "/img/og/terms.jpg",
+    },
+    "rent-calculator": {
+        "title": "Rent Calculator: How Much Rent Can You Afford?",
+        "desc": "Work out how much rent your take-home pay can carry, what is left after bills, and whether your savings target survives. Free, no signup.",
+        "h1": "How much rent can you actually afford?",
+        "og": "/img/og/rent-calculator.jpg",
     },
     "free-budget-template": {
         "title": "Free Budget Planner: Printable One-Page PDF (No Email)",
