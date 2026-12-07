@@ -296,7 +296,8 @@ ORG_NODE = {
         "height": 512,
     },
     "description": SITE["description"],
-    "sameAs": ["https://www.pinterest.com/bloomandbudget1/"],
+    "sameAs": ["https://www.pinterest.com/bloomandbudget1/",
+               "https://www.facebook.com/people/Emma-Jane/61596506286714/"],
     **({"email": EMAIL} if EMAIL else {}),
 }
 
