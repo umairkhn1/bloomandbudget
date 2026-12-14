@@ -399,5 +399,25 @@
     "money": true,
     "templateCallout": true,
     "shortAnswer": "The ten are written communication, async updates, tool fluency, self-management, documentation, video presence, spreadsheet literacy, customer-facing writing, one specific technical skill and reliability. Prove them with samples and a small project rather than claiming them, and apply to five tailored roles instead of fifty."
+  },
+  {
+    "slug": "gift-budget",
+    "title": "How Much to Spend on Gifts<br>Without Wrecking January",
+    "titlePlain": "How Much to Spend on Gifts Without Wrecking January",
+    "seoTitle": "How Much to Spend on Gifts This Year",
+    "meta": "A real number for holiday gifts on a first salary: the 1-2% rule, the ten-minute list method, and how to hold the budget when December speeds up.",
+    "category": "Budgeting",
+    "categorySlug": "budgeting",
+    "tag": "Budgeting",
+    "date": "2026-12-14",
+    "cover": "/img/cover-gift-budget.webp",
+    "coverFallback": "/img/cover-gift-budget.png",
+    "coverWidth": 1200,
+    "coverHeight": 750,
+    "coverAlt": "Kraft-wrapped gifts, twine and a gift list on cream linen",
+    "excerpt": "Nobody budgets for December, and December is the most expensive month of the year. Here is the number to spend, and how to hold it.",
+    "money": true,
+    "templateCallout": true,
+    "shortAnswer": "Aim for 1 to 2 percent of your yearly take-home pay, which is roughly $400 to $700 on a first salary. Then write every name down with a cap next to it, add a line for cards, wrapping and postage, and pay with debit rather than credit."
   }
 ]
