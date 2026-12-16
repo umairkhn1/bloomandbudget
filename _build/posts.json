@@ -419,5 +419,25 @@
     "money": true,
     "templateCallout": true,
     "shortAnswer": "Aim for 1 to 2 percent of your yearly take-home pay, which is roughly $400 to $700 on a first salary. Then write every name down with a cap next to it, add a line for cards, wrapping and postage, and pay with debit rather than credit."
+  },
+  {
+    "slug": "move-back-home",
+    "title": "Should You Move Back Home<br>to Save Money?",
+    "titlePlain": "Should You Move Back Home to Save Money?",
+    "seoTitle": "Should You Move Back Home to Save Money?",
+    "meta": "Moving back home can free about $1,050 a month on a first salary. When it is worth it, what it costs, and the one-page plan that makes it work.",
+    "category": "Budgeting",
+    "categorySlug": "budgeting",
+    "tag": "Budgeting",
+    "date": "2026-12-16",
+    "cover": "/img/cover-move-back-home.webp",
+    "coverFallback": "/img/cover-move-back-home.png",
+    "coverWidth": 1200,
+    "coverHeight": 750,
+    "coverAlt": "A childhood bedroom turned young adult's room with cream linen and a small desk",
+    "excerpt": "Moving back home can free about $1,050 a month. The maths, the parts that do not fit in a spreadsheet, and the one-page plan that stops it drifting.",
+    "money": true,
+    "templateCallout": true,
+    "shortAnswer": "It is worth it if you have a specific target, a written exit date and a rule that the saved money goes to an account you cannot touch. On a $48,000 salary it frees roughly $1,050 a month. It is a bad idea with no target, no date, or a home where you cannot be an adult."
   }
 ]

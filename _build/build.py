@@ -991,6 +991,7 @@ def build_llms():
         "balcony-setup-cost": "A renter's balcony from $0 to $362, line by line, plus the lease rules and what survives weather.",
         "gaming-budget": "How to afford games without debt: the real cost of a release, when launch week is bad value, and a monthly games number.",
         "remote-job-skills": "Ten skills remote employers screen for, how to prove each with no remote experience, and a 30-day plan.",
+        "move-back-home": "Moving back home to save money: what it frees each month, the four questions to answer first, and the one-page agreement that stops it drifting.",
         "gift-budget": "A real gift budget for a first salary: the 1-2% rule, the ten-minute list, and where December money leaks.",
         "cv-no-experience": "A one-page CV with no experience: what counts as experience, bullets with numbers, and what to leave out.",
         "money-habits": "Ten money habits that remove decisions instead of adding discipline: payday transfers, a $100 floor, the wants list.",
