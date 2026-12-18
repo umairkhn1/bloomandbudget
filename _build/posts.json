@@ -439,5 +439,25 @@
     "money": true,
     "templateCallout": true,
     "shortAnswer": "It is worth it if you have a specific target, a written exit date and a rule that the saved money goes to an account you cannot touch. On a $48,000 salary it frees roughly $1,050 a month. It is a bad idea with no target, no date, or a home where you cannot be an adult."
+  },
+  {
+    "slug": "sinking-funds",
+    "title": "Sinking Funds, Explained<br>(And Why They Beat Surprises)",
+    "titlePlain": "Sinking Funds, Explained: The Account That Ends Surprise Bills",
+    "seoTitle": "What Is a Sinking Fund? Explained With Real Numbers",
+    "meta": "A sinking fund is money set aside monthly for a bill you can see coming. How to size one, where to keep it, and the 10% ceiling on a first salary.",
+    "category": "Saving",
+    "categorySlug": "saving",
+    "tag": "Saving",
+    "date": "2026-12-18",
+    "cover": "/img/cover-sinking-funds.webp",
+    "coverFallback": "/img/cover-sinking-funds.png",
+    "coverWidth": 1200,
+    "coverHeight": 750,
+    "coverAlt": "Three glass jars holding folded notes and coins on cream linen",
+    "excerpt": "A sinking fund is money set aside every month for a bill you already know is coming. The arithmetic, the 10% ceiling, and why it beats a budget.",
+    "money": true,
+    "templateCallout": true,
+    "shortAnswer": "Take the yearly cost of a predictable bill, divide by twelve, and move that amount to a separate savings account the day after payday. A $1,200 insurance bill becomes $100 a month. Keep total contributions under 10 percent of take-home pay."
   }
 ]
