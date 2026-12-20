@@ -993,6 +993,7 @@ def build_llms():
         "remote-job-skills": "Ten skills remote employers screen for, how to prove each with no remote experience, and a 30-day plan.",
         "move-back-home": "Moving back home to save money: what it frees each month, the four questions to answer first, and the one-page agreement that stops it drifting.",
         "sinking-funds": "What a sinking fund is, how to size it from the yearly bill, and why it beats a budget for costs you can see coming.",
+        "split-rent-roommate": "Splitting rent by income instead of 50/50: the formula, a worked $1,800 example, unequal rooms, and the conversation script.",
         "gift-budget": "A real gift budget for a first salary: the 1-2% rule, the ten-minute list, and where December money leaks.",
         "cv-no-experience": "A one-page CV with no experience: what counts as experience, bullets with numbers, and what to leave out.",
         "money-habits": "Ten money habits that remove decisions instead of adding discipline: payday transfers, a $100 floor, the wants list.",

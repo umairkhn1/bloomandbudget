@@ -134,7 +134,7 @@
     "coverWidth": 1200,
     "coverHeight": 750,
     "coverAlt": "Glass jar with folded banknotes and a small plant",
-    "excerpt": "\u201cSave 3\u20136 months of expenses\u201d is cute advice when rent eats half your paycheck. Here is the version that actually works on a starter salary.",
+    "excerpt": "“Save 3–6 months of expenses” is cute advice when rent eats half your paycheck. Here is the version that actually works on a starter salary.",
     "money": true,
     "templateCallout": true,
     "shortAnswer": "Start at $500, then build to one month of essential expenses, then three. Keep it in a separate high-yield savings account, fund it automatically on payday, and spend it only on things that are genuinely unexpected and genuinely urgent.",
@@ -459,5 +459,25 @@
     "money": true,
     "templateCallout": true,
     "shortAnswer": "Take the yearly cost of a predictable bill, divide by twelve, and move that amount to a separate savings account the day after payday. A $1,200 insurance bill becomes $100 a month. Keep total contributions under 10 percent of take-home pay."
+  },
+  {
+    "slug": "split-rent-roommate",
+    "title": "How to Split Rent With a Roommate<br>When You Earn Different Amounts",
+    "titlePlain": "How to Split Rent With a Roommate by Income",
+    "seoTitle": "How to Split Rent With a Roommate by Income (With Math)",
+    "meta": "How to split rent with a roommate when incomes differ: the proportional formula, a worked example at $1,800, unequal rooms, and the conversation script.",
+    "category": "Budgeting",
+    "categorySlug": "budgeting",
+    "tag": "Budgeting",
+    "date": "2026-12-20",
+    "cover": "/img/cover-split-rent-roommate.webp",
+    "coverFallback": "/img/cover-split-rent-roommate.png",
+    "coverWidth": 1200,
+    "coverHeight": 750,
+    "coverAlt": "Two sets of house keys, a calculator and a coffee on cream linen",
+    "excerpt": "Equal rent does not mean equal burden. The proportional split by take-home pay, what to do about unequal rooms, and how to say it without it being weird.",
+    "money": true,
+    "templateCallout": true,
+    "shortAnswer": "Split rent in proportion to take-home pay: divide your income by your combined income, then multiply by the rent. On $1,800 with take-homes of $3,129 and $2,400, that is $1,019 and $781. Use net pay, not salary, and split the deposit in the same proportion."
   }
 ]
